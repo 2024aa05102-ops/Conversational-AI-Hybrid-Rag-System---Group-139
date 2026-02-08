@@ -1,0 +1,1246 @@
+[
+  {
+    "question": "Which topic has more content in the corpus: Celebrate the Nun or Jakarta?",
+    "ground_truth": "Jakarta",
+    "answer": "Jakarta",
+    "url": "https://en.wikipedia.org/wiki/Jakarta",
+    "source_chunk_ids": [
+      "doc409_chunk0",
+      "doc43_chunk0"
+    ],
+    "category": "comparative",
+    "question_id": "q1",
+    "source_url": "https://en.wikipedia.org/wiki/Jakarta"
+  },
+  {
+    "question": "What are two important facts about South Korea from the article?",
+    "ground_truth": "South Korea , officially the Republic of Korea ( ROK ) , is a country in East Asia. the American-led United Nations Command and the Soviet-backed People 's Volunteer Army from China",
+    "answer": "South Korea , officially the Republic of Korea ( ROK ) , is a country in East Asia. the American-led United Nations Command and the Soviet-backed People 's Volunteer Army from China",
+    "url": "https://en.wikipedia.org/wiki/South_Korea",
+    "source_chunk_ids": [
+      "doc195_chunk0",
+      "doc195_chunk1"
+    ],
+    "category": "multi-hop",
+    "question_id": "q2",
+    "source_url": "https://en.wikipedia.org/wiki/South_Korea"
+  },
+  {
+    "question": "What does the description suggest Electromagnetism primarily is?",
+    "ground_truth": "Electromagnetism is primarily a person.",
+    "answer": "Electromagnetism is primarily a person.",
+    "url": "https://en.wikipedia.org/wiki/Electromagnetism",
+    "source_chunk_ids": [
+      "doc127_chunk1"
+    ],
+    "category": "inferential",
+    "question_id": "q3",
+    "source_url": "https://en.wikipedia.org/wiki/Electromagnetism"
+  },
+  {
+    "question": "Between Indian Ocean and Malaria, which article provides more detail?",
+    "ground_truth": "Malaria",
+    "answer": "Malaria",
+    "url": "https://en.wikipedia.org/wiki/Malaria",
+    "source_chunk_ids": [
+      "doc132_chunk0",
+      "doc193_chunk0"
+    ],
+    "category": "comparative",
+    "question_id": "q4",
+    "source_url": "https://en.wikipedia.org/wiki/Malaria"
+  },
+  {
+    "question": "Describe Fazlur Rahman Malik briefly.",
+    "ground_truth": "Early career After completing his studies , Fazlur Rahman began his teaching career , initially at Durham University , where he taught Persian and Islamic philosophy",
+    "answer": "Early career After completing his studies , Fazlur Rahman began his teaching career , initially at Durham University , where he taught Persian and Islamic philosophy",
+    "url": "https://en.wikipedia.org/wiki/Fazlur_Rahman_Malik",
+    "source_chunk_ids": [
+      "doc446_chunk1"
+    ],
+    "category": "factual",
+    "question_id": "q5",
+    "source_url": "https://en.wikipedia.org/wiki/Fazlur_Rahman_Malik"
+  },
+  {
+    "question": "What does the description suggest IBM primarily is?",
+    "ground_truth": "IBM is primarily a topic.",
+    "answer": "IBM is primarily a topic.",
+    "url": "https://en.wikipedia.org/wiki/IBM",
+    "source_chunk_ids": [
+      "doc49_chunk12"
+    ],
+    "category": "inferential",
+    "question_id": "q6",
+    "source_url": "https://en.wikipedia.org/wiki/IBM"
+  },
+  {
+    "question": "Which topic has more content in the corpus: Gabriel García Márquez or JFK Olimps?",
+    "ground_truth": "Gabriel García Márquez",
+    "answer": "Gabriel García Márquez",
+    "url": "https://en.wikipedia.org/wiki/Gabriel_Garc%C3%ADa_M%C3%A1rquez",
+    "source_chunk_ids": [
+      "doc150_chunk0",
+      "doc360_chunk0"
+    ],
+    "category": "comparative",
+    "question_id": "q7",
+    "source_url": "https://en.wikipedia.org/wiki/Gabriel_Garc%C3%ADa_M%C3%A1rquez"
+  },
+  {
+    "question": "Define Palau.",
+    "ground_truth": "against joining the Federated States of Micronesia in 1978 , the islands gained full sovereignty in 1994 under a Compact of Free Association with the United States",
+    "answer": "against joining the Federated States of Micronesia in 1978 , the islands gained full sovereignty in 1994 under a Compact of Free Association with the United States",
+    "url": "https://en.wikipedia.org/wiki/Palau",
+    "source_chunk_ids": [
+      "doc160_chunk1"
+    ],
+    "category": "factual",
+    "question_id": "q8",
+    "source_url": "https://en.wikipedia.org/wiki/Palau"
+  },
+  {
+    "question": "Of Russia and Edge computing, which title comes first alphabetically?",
+    "ground_truth": "Edge computing",
+    "answer": "Edge computing",
+    "url": "https://en.wikipedia.org/wiki/Edge_computing",
+    "source_chunk_ids": [
+      "doc107_chunk0",
+      "doc189_chunk0"
+    ],
+    "category": "comparative",
+    "question_id": "q9",
+    "source_url": "https://en.wikipedia.org/wiki/Edge_computing"
+  },
+  {
+    "question": "According to the article, how would you classify Colonialism?",
+    "ground_truth": "Colonialism is primarily a topic.",
+    "answer": "Colonialism is primarily a topic.",
+    "url": "https://en.wikipedia.org/wiki/Colonialism",
+    "source_chunk_ids": [
+      "doc142_chunk17"
+    ],
+    "category": "inferential",
+    "question_id": "q10",
+    "source_url": "https://en.wikipedia.org/wiki/Colonialism"
+  },
+  {
+    "question": "From the text, what category does Utah belong to?",
+    "ground_truth": "Utah is primarily a topic.",
+    "answer": "Utah is primarily a topic.",
+    "url": "https://en.wikipedia.org/wiki/Utah",
+    "source_chunk_ids": [
+      "doc61_chunk13"
+    ],
+    "category": "inferential",
+    "question_id": "q11",
+    "source_url": "https://en.wikipedia.org/wiki/Utah"
+  },
+  {
+    "question": "Compare Merton Abbey Works and 2012 New Mexico Bowl: which has a longer Wikipedia entry?",
+    "ground_truth": "2012 New Mexico Bowl",
+    "answer": "2012 New Mexico Bowl",
+    "url": "https://en.wikipedia.org/wiki/2012_New_Mexico_Bowl",
+    "source_chunk_ids": [
+      "doc262_chunk0",
+      "doc364_chunk0"
+    ],
+    "category": "comparative",
+    "question_id": "q12",
+    "source_url": "https://en.wikipedia.org/wiki/2012_New_Mexico_Bowl"
+  },
+  {
+    "question": "Which is described first in the alphabet: Kee Taylor or Daigo (name)?",
+    "ground_truth": "Daigo (name)",
+    "answer": "Daigo (name)",
+    "url": "https://en.wikipedia.org/wiki/Daigo_(name)",
+    "source_chunk_ids": [
+      "doc344_chunk0",
+      "doc460_chunk0"
+    ],
+    "category": "comparative",
+    "question_id": "q13",
+    "source_url": "https://en.wikipedia.org/wiki/Daigo_(name)"
+  },
+  {
+    "question": "Of Toyota and Lunar Panoramic Photography - Apollo 11, which title comes first alphabetically?",
+    "ground_truth": "Lunar Panoramic Photography - Apollo 11",
+    "answer": "Lunar Panoramic Photography - Apollo 11",
+    "url": "https://en.wikipedia.org/wiki/Lunar_Panoramic_Photography_-_Apollo_11",
+    "source_chunk_ids": [
+      "doc103_chunk0",
+      "doc392_chunk0"
+    ],
+    "category": "comparative",
+    "question_id": "q14",
+    "source_url": "https://en.wikipedia.org/wiki/Lunar_Panoramic_Photography_-_Apollo_11"
+  },
+  {
+    "question": "Define Simone Pignoni.",
+    "ground_truth": "Simone Pignoni ( April 17 , 1611 – December 16 , 1698 ) was an Italian painter of the Baroque period",
+    "answer": "Simone Pignoni ( April 17 , 1611 – December 16 , 1698 ) was an Italian painter of the Baroque period",
+    "url": "https://en.wikipedia.org/wiki/Simone_Pignoni",
+    "source_chunk_ids": [
+      "doc400_chunk0"
+    ],
+    "category": "factual",
+    "question_id": "q15",
+    "source_url": "https://en.wikipedia.org/wiki/Simone_Pignoni"
+  },
+  {
+    "question": "Explain Mona El-Saghir including both its definition and an interesting detail.",
+    "ground_truth": "Mona El Saghir ( Arabic : منى الصغير ) is the former head of the Egyptian television Script Review and Material Classification Department , previously known as the Egyptian television Censorship Department , ( رقابة التليفزيون المصرى ). The department is the central department responsible for reviewing scripts and video materials airing on state-run Egyptian television : terrestrial , satellite , and on the Nile Television Network",
+    "answer": "Mona El Saghir ( Arabic : منى الصغير ) is the former head of the Egyptian television Script Review and Material Classification Department , previously known as the Egyptian television Censorship Department , ( رقابة التليفزيون المصرى ). The department is the central department responsible for reviewing scripts and video materials airing on state-run Egyptian television : terrestrial , satellite , and on the Nile Television Network",
+    "url": "https://en.wikipedia.org/wiki/Mona_El-Saghir",
+    "source_chunk_ids": [
+      "doc245_chunk0"
+    ],
+    "category": "multi-hop",
+    "question_id": "q16",
+    "source_url": "https://en.wikipedia.org/wiki/Mona_El-Saghir"
+  },
+  {
+    "question": "Who or what is Doug Sheldon?",
+    "ground_truth": "Doug Sheldon ( born Bernard Bobrow , 22 June 1936 ) is an English former pop singer , actor , and novelist",
+    "answer": "Doug Sheldon ( born Bernard Bobrow , 22 June 1936 ) is an English former pop singer , actor , and novelist",
+    "url": "https://en.wikipedia.org/wiki/Doug_Sheldon",
+    "source_chunk_ids": [
+      "doc470_chunk0"
+    ],
+    "category": "factual",
+    "question_id": "q17",
+    "source_url": "https://en.wikipedia.org/wiki/Doug_Sheldon"
+  },
+  {
+    "question": "Of Texas and Cryptocurrency, which title comes first alphabetically?",
+    "ground_truth": "Cryptocurrency",
+    "answer": "Cryptocurrency",
+    "url": "https://en.wikipedia.org/wiki/Cryptocurrency",
+    "source_chunk_ids": [
+      "doc130_chunk0",
+      "doc16_chunk0"
+    ],
+    "category": "comparative",
+    "question_id": "q18",
+    "source_url": "https://en.wikipedia.org/wiki/Cryptocurrency"
+  },
+  {
+    "question": "What does the article say Jordan is?",
+    "ground_truth": "as the Jordan Armed Forces , was the most effective among the Arab troops involved in the war",
+    "answer": "as the Jordan Armed Forces , was the most effective among the Arab troops involved in the war",
+    "url": "https://en.wikipedia.org/wiki/Jordan",
+    "source_chunk_ids": [
+      "doc185_chunk20"
+    ],
+    "category": "factual",
+    "question_id": "q19",
+    "source_url": "https://en.wikipedia.org/wiki/Jordan"
+  },
+  {
+    "question": "What can you tell me about Himalayas?",
+    "ground_truth": "in Late Triassic ( 237–201 Mya )",
+    "answer": "in Late Triassic ( 237–201 Mya )",
+    "url": "https://en.wikipedia.org/wiki/Himalayas",
+    "source_chunk_ids": [
+      "doc54_chunk6"
+    ],
+    "category": "factual",
+    "question_id": "q20",
+    "source_url": "https://en.wikipedia.org/wiki/Himalayas"
+  },
+  {
+    "question": "According to the article, how would you classify Blockchain?",
+    "ground_truth": "Blockchain is primarily a topic.",
+    "answer": "Blockchain is primarily a topic.",
+    "url": "https://en.wikipedia.org/wiki/Blockchain",
+    "source_chunk_ids": [
+      "doc35_chunk2"
+    ],
+    "category": "inferential",
+    "question_id": "q21",
+    "source_url": "https://en.wikipedia.org/wiki/Blockchain"
+  },
+  {
+    "question": "Explain Colorado including both its definition and an interesting detail.",
+    "ground_truth": "Colorado is a landlocked state in the Western United States. education attainment , employment , and healthcare quality",
+    "answer": "Colorado is a landlocked state in the Western United States. education attainment , employment , and healthcare quality",
+    "url": "https://en.wikipedia.org/wiki/Colorado",
+    "source_chunk_ids": [
+      "doc155_chunk0",
+      "doc155_chunk1"
+    ],
+    "category": "multi-hop",
+    "question_id": "q22",
+    "source_url": "https://en.wikipedia.org/wiki/Colorado"
+  },
+  {
+    "question": "Give a comprehensive answer: What is Melaka Aerorail and what makes it significant?",
+    "ground_truth": "Melaka Aerorail is a proposed monorail line to be constructed in Malacca City , in Malaysia. It will be built in two phases : 9",
+    "answer": "Melaka Aerorail is a proposed monorail line to be constructed in Malacca City , in Malaysia. It will be built in two phases : 9",
+    "url": "https://en.wikipedia.org/wiki/Melaka_Aerorail",
+    "source_chunk_ids": [
+      "doc201_chunk0"
+    ],
+    "category": "multi-hop",
+    "question_id": "q23",
+    "source_url": "https://en.wikipedia.org/wiki/Melaka_Aerorail"
+  },
+  {
+    "question": "What does the description suggest Mexico primarily is?",
+    "ground_truth": "Mexico is primarily a topic.",
+    "answer": "Mexico is primarily a topic.",
+    "url": "https://en.wikipedia.org/wiki/Mexico",
+    "source_chunk_ids": [
+      "doc200_chunk34"
+    ],
+    "category": "inferential",
+    "question_id": "q24",
+    "source_url": "https://en.wikipedia.org/wiki/Mexico"
+  },
+  {
+    "question": "Which topic has more content in the corpus: United Nations or Young Bond?",
+    "ground_truth": "United Nations",
+    "answer": "United Nations",
+    "url": "https://en.wikipedia.org/wiki/United_Nations",
+    "source_chunk_ids": [
+      "doc30_chunk0",
+      "doc471_chunk0"
+    ],
+    "category": "comparative",
+    "question_id": "q25",
+    "source_url": "https://en.wikipedia.org/wiki/United_Nations"
+  },
+  {
+    "question": "Between Future Weather and Moldova, which article provides more detail?",
+    "ground_truth": "Moldova",
+    "answer": "Moldova",
+    "url": "https://en.wikipedia.org/wiki/Moldova",
+    "source_chunk_ids": [
+      "doc327_chunk0",
+      "doc121_chunk0"
+    ],
+    "category": "comparative",
+    "question_id": "q26",
+    "source_url": "https://en.wikipedia.org/wiki/Moldova"
+  },
+  {
+    "question": "Describe Himalayas briefly.",
+    "ground_truth": "is released as rain , typically heavy rain",
+    "answer": "is released as rain , typically heavy rain",
+    "url": "https://en.wikipedia.org/wiki/Himalayas",
+    "source_chunk_ids": [
+      "doc54_chunk14"
+    ],
+    "category": "factual",
+    "question_id": "q27",
+    "source_url": "https://en.wikipedia.org/wiki/Himalayas"
+  },
+  {
+    "question": "What are two important facts about William Shakespeare from the article?",
+    "ground_truth": "William Shakespeare ( c. , all considered to be among the finest works in English",
+    "answer": "William Shakespeare ( c. , all considered to be among the finest works in English",
+    "url": "https://en.wikipedia.org/wiki/William_Shakespeare",
+    "source_chunk_ids": [
+      "doc67_chunk0",
+      "doc67_chunk1"
+    ],
+    "category": "multi-hop",
+    "question_id": "q28",
+    "source_url": "https://en.wikipedia.org/wiki/William_Shakespeare"
+  },
+  {
+    "question": "Of Duality gap and Shuji Kataoka, which title comes first alphabetically?",
+    "ground_truth": "Duality gap",
+    "answer": "Duality gap",
+    "url": "https://en.wikipedia.org/wiki/Duality_gap",
+    "source_chunk_ids": [
+      "doc393_chunk0",
+      "doc448_chunk0"
+    ],
+    "category": "comparative",
+    "question_id": "q29",
+    "source_url": "https://en.wikipedia.org/wiki/Duality_gap"
+  },
+  {
+    "question": "Describe Simone Pignoni: what is it and provide one notable fact.",
+    "ground_truth": "Simone Pignoni ( April 17 , 1611 – December 16 , 1698 ) was an Italian painter of the Baroque period. Biography He apprenticed with Fabrizio Boschi , then with the more academic and puritanical Domenico Passignano , and finally with Francesco Furini",
+    "answer": "Simone Pignoni ( April 17 , 1611 – December 16 , 1698 ) was an Italian painter of the Baroque period. Biography He apprenticed with Fabrizio Boschi , then with the more academic and puritanical Domenico Passignano , and finally with Francesco Furini",
+    "url": "https://en.wikipedia.org/wiki/Simone_Pignoni",
+    "source_chunk_ids": [
+      "doc400_chunk0"
+    ],
+    "category": "multi-hop",
+    "question_id": "q30",
+    "source_url": "https://en.wikipedia.org/wiki/Simone_Pignoni"
+  },
+  {
+    "question": "What are two important facts about Valentin Yotov (footballer) from the article?",
+    "ground_truth": "Valentin Yotov ( Bulgarian : Валентин Йотов ; born 18 January 2006 ) is a professional footballer who plays as an attacking midfielder and forward for Gibraltar Football League club Glacis United. Born in the United States , he is a Bulgaria youth international",
+    "answer": "Valentin Yotov ( Bulgarian : Валентин Йотов ; born 18 January 2006 ) is a professional footballer who plays as an attacking midfielder and forward for Gibraltar Football League club Glacis United. Born in the United States , he is a Bulgaria youth international",
+    "url": "https://en.wikipedia.org/wiki/Valentin_Yotov_(footballer)",
+    "source_chunk_ids": [
+      "doc397_chunk0"
+    ],
+    "category": "multi-hop",
+    "question_id": "q31",
+    "source_url": "https://en.wikipedia.org/wiki/Valentin_Yotov_(footballer)"
+  },
+  {
+    "question": "Based on the description, what type of entity is Cholera autoinducer-1?",
+    "ground_truth": "Cholera autoinducer-1 is primarily a topic.",
+    "answer": "Cholera autoinducer-1 is primarily a topic.",
+    "url": "https://en.wikipedia.org/wiki/Cholera_autoinducer-1",
+    "source_chunk_ids": [
+      "doc411_chunk2"
+    ],
+    "category": "inferential",
+    "question_id": "q32",
+    "source_url": "https://en.wikipedia.org/wiki/Cholera_autoinducer-1"
+  },
+  {
+    "question": "Based on the description, what type of entity is Rabindranath Tagore?",
+    "ground_truth": "Rabindranath Tagore is primarily a topic.",
+    "answer": "Rabindranath Tagore is primarily a topic.",
+    "url": "https://en.wikipedia.org/wiki/Rabindranath_Tagore",
+    "source_chunk_ids": [
+      "doc141_chunk9"
+    ],
+    "category": "inferential",
+    "question_id": "q33",
+    "source_url": "https://en.wikipedia.org/wiki/Rabindranath_Tagore"
+  },
+  {
+    "question": "What does the description suggest Brunei primarily is?",
+    "ground_truth": "Brunei is primarily a topic.",
+    "answer": "Brunei is primarily a topic.",
+    "url": "https://en.wikipedia.org/wiki/Brunei",
+    "source_chunk_ids": [
+      "doc147_chunk11"
+    ],
+    "category": "inferential",
+    "question_id": "q34",
+    "source_url": "https://en.wikipedia.org/wiki/Brunei"
+  },
+  {
+    "question": "Describe Arjun Reddy briefly.",
+    "ground_truth": "Amazon Prime Video , which made it available online on the 50th day of theatrical release",
+    "answer": "Amazon Prime Video , which made it available online on the 50th day of theatrical release",
+    "url": "https://en.wikipedia.org/wiki/Arjun_Reddy",
+    "source_chunk_ids": [
+      "doc368_chunk8"
+    ],
+    "category": "factual",
+    "question_id": "q35",
+    "source_url": "https://en.wikipedia.org/wiki/Arjun_Reddy"
+  },
+  {
+    "question": "In one sentence, what is HTTP?",
+    "ground_truth": "HTTP authentication specification includes realms that provide an arbitrary , implementation-specific construct for further dividing resources common to a given root URI",
+    "answer": "HTTP authentication specification includes realms that provide an arbitrary , implementation-specific construct for further dividing resources common to a given root URI",
+    "url": "https://en.wikipedia.org/wiki/HTTP",
+    "source_chunk_ids": [
+      "doc122_chunk6"
+    ],
+    "category": "factual",
+    "question_id": "q36",
+    "source_url": "https://en.wikipedia.org/wiki/HTTP"
+  },
+  {
+    "question": "Give a comprehensive answer: What is 2012 New Mexico Bowl and what makes it significant?",
+    "ground_truth": "The 2012 Gildan New Mexico Bowl was a post-season American college football bowl game that was held on December 15 , 2012 , at University Stadium on the campus of the University of New Mexico in Albuquerque , New Mexico in the United States. the Mountain West Conference which has had a tie-in since the game 's establishment in 2006",
+    "answer": "The 2012 Gildan New Mexico Bowl was a post-season American college football bowl game that was held on December 15 , 2012 , at University Stadium on the campus of the University of New Mexico in Albuquerque , New Mexico in the United States. the Mountain West Conference which has had a tie-in since the game 's establishment in 2006",
+    "url": "https://en.wikipedia.org/wiki/2012_New_Mexico_Bowl",
+    "source_chunk_ids": [
+      "doc364_chunk0",
+      "doc364_chunk1"
+    ],
+    "category": "multi-hop",
+    "question_id": "q37",
+    "source_url": "https://en.wikipedia.org/wiki/2012_New_Mexico_Bowl"
+  },
+  {
+    "question": "Explain what Battle of Monte Santiago is.",
+    "ground_truth": "The Battle of Monte Santiago was fought on 7–8 April 1827 , between the Argentine Navy and the Imperial Brazilian Navy , during the Cisplatine War",
+    "answer": "The Battle of Monte Santiago was fought on 7–8 April 1827 , between the Argentine Navy and the Imperial Brazilian Navy , during the Cisplatine War",
+    "url": "https://en.wikipedia.org/wiki/Battle_of_Monte_Santiago",
+    "source_chunk_ids": [
+      "doc349_chunk0"
+    ],
+    "category": "factual",
+    "question_id": "q38",
+    "source_url": "https://en.wikipedia.org/wiki/Battle_of_Monte_Santiago"
+  },
+  {
+    "question": "What does the description suggest Hakea persiehana primarily is?",
+    "ground_truth": "Hakea persiehana is primarily a topic.",
+    "answer": "Hakea persiehana is primarily a topic.",
+    "url": "https://en.wikipedia.org/wiki/Hakea_persiehana",
+    "source_chunk_ids": [
+      "doc447_chunk0"
+    ],
+    "category": "inferential",
+    "question_id": "q39",
+    "source_url": "https://en.wikipedia.org/wiki/Hakea_persiehana"
+  },
+  {
+    "question": "Explain Viscount Teviot including both its definition and an interesting detail.",
+    "ground_truth": "Viscount Teviot was a title that was created twice in the Peerage of Scotland. The first creation was on 20 October 1685 for the Honourable Robert Spencer of the Spencer family",
+    "answer": "Viscount Teviot was a title that was created twice in the Peerage of Scotland. The first creation was on 20 October 1685 for the Honourable Robert Spencer of the Spencer family",
+    "url": "https://en.wikipedia.org/wiki/Viscount_Teviot",
+    "source_chunk_ids": [
+      "doc338_chunk0"
+    ],
+    "category": "multi-hop",
+    "question_id": "q40",
+    "source_url": "https://en.wikipedia.org/wiki/Viscount_Teviot"
+  },
+  {
+    "question": "What does the article say Belarus is?",
+    "ground_truth": "The judicial system lacks independence and is subject to political interference",
+    "answer": "The judicial system lacks independence and is subject to political interference",
+    "url": "https://en.wikipedia.org/wiki/Belarus",
+    "source_chunk_ids": [
+      "doc19_chunk21"
+    ],
+    "category": "factual",
+    "question_id": "q41",
+    "source_url": "https://en.wikipedia.org/wiki/Belarus"
+  },
+  {
+    "question": "What are two important facts about Anthropology from the article?",
+    "ground_truth": "Anthropology is the scientific study of humanity that crosses biology and sociology , concerned with human behavior , human biology , cultures , societies , and linguistics , in both the present and past , including archaic humans. , and the creation of a chair in anthropology and ethnography in 1850 at the French National Museum of Natural History by Jean Louis Armand de Quatrefages de Bréau",
+    "answer": "Anthropology is the scientific study of humanity that crosses biology and sociology , concerned with human behavior , human biology , cultures , societies , and linguistics , in both the present and past , including archaic humans. , and the creation of a chair in anthropology and ethnography in 1850 at the French National Museum of Natural History by Jean Louis Armand de Quatrefages de Bréau",
+    "url": "https://en.wikipedia.org/wiki/Anthropology",
+    "source_chunk_ids": [
+      "doc95_chunk0",
+      "doc95_chunk1"
+    ],
+    "category": "multi-hop",
+    "question_id": "q42",
+    "source_url": "https://en.wikipedia.org/wiki/Anthropology"
+  },
+  {
+    "question": "From the text, what category does Sudan belong to?",
+    "ground_truth": "Sudan is primarily a topic.",
+    "answer": "Sudan is primarily a topic.",
+    "url": "https://en.wikipedia.org/wiki/Sudan",
+    "source_chunk_ids": [
+      "doc117_chunk28"
+    ],
+    "category": "inferential",
+    "question_id": "q43",
+    "source_url": "https://en.wikipedia.org/wiki/Sudan"
+  },
+  {
+    "question": "Of Mali and Rome, which title comes first alphabetically?",
+    "ground_truth": "Mali",
+    "answer": "Mali",
+    "url": "https://en.wikipedia.org/wiki/Mali",
+    "source_chunk_ids": [
+      "doc27_chunk0",
+      "doc81_chunk0"
+    ],
+    "category": "comparative",
+    "question_id": "q44",
+    "source_url": "https://en.wikipedia.org/wiki/Mali"
+  },
+  {
+    "question": "What can be inferred about the nature of Cathy McMorris Rodgers from its description?",
+    "ground_truth": "Cathy McMorris Rodgers is primarily a topic.",
+    "answer": "Cathy McMorris Rodgers is primarily a topic.",
+    "url": "https://en.wikipedia.org/wiki/Cathy_McMorris_Rodgers",
+    "source_chunk_ids": [
+      "doc309_chunk6"
+    ],
+    "category": "inferential",
+    "question_id": "q45",
+    "source_url": "https://en.wikipedia.org/wiki/Cathy_McMorris_Rodgers"
+  },
+  {
+    "question": "Compare Cholera autoinducer-1 and Anthropology: which has a longer Wikipedia entry?",
+    "ground_truth": "Anthropology",
+    "answer": "Anthropology",
+    "url": "https://en.wikipedia.org/wiki/Anthropology",
+    "source_chunk_ids": [
+      "doc411_chunk0",
+      "doc95_chunk0"
+    ],
+    "category": "comparative",
+    "question_id": "q46",
+    "source_url": "https://en.wikipedia.org/wiki/Anthropology"
+  },
+  {
+    "question": "What does the description suggest World Health Organization primarily is?",
+    "ground_truth": "World Health Organization is primarily a topic.",
+    "answer": "World Health Organization is primarily a topic.",
+    "url": "https://en.wikipedia.org/wiki/World_Health_Organization",
+    "source_chunk_ids": [
+      "doc73_chunk22"
+    ],
+    "category": "inferential",
+    "question_id": "q47",
+    "source_url": "https://en.wikipedia.org/wiki/World_Health_Organization"
+  },
+  {
+    "question": "Give a comprehensive answer: What is Keith Learmonth and what makes it significant?",
+    "ground_truth": "Keith Learmonth ( born in 1933 ) is a former Australian soccer player. season",
+    "answer": "Keith Learmonth ( born in 1933 ) is a former Australian soccer player. season",
+    "url": "https://en.wikipedia.org/wiki/Keith_Learmonth",
+    "source_chunk_ids": [
+      "doc367_chunk0",
+      "doc367_chunk1"
+    ],
+    "category": "multi-hop",
+    "question_id": "q48",
+    "source_url": "https://en.wikipedia.org/wiki/Keith_Learmonth"
+  },
+  {
+    "question": "What is Hakea persiehana and what is one key characteristic mentioned about it?",
+    "ground_truth": "Hakea persiehana is a shrub or small tree in the genus Hakea , which comprises approximately 150 species restricted to Australia. Most Hakea seed are usually dispersed by an environmental trigger rather than when seed matures , quite often by fire , whilst other species may require sporadic flooding rains to establish",
+    "answer": "Hakea persiehana is a shrub or small tree in the genus Hakea , which comprises approximately 150 species restricted to Australia. Most Hakea seed are usually dispersed by an environmental trigger rather than when seed matures , quite often by fire , whilst other species may require sporadic flooding rains to establish",
+    "url": "https://en.wikipedia.org/wiki/Hakea_persiehana",
+    "source_chunk_ids": [
+      "doc447_chunk0"
+    ],
+    "category": "multi-hop",
+    "question_id": "q49",
+    "source_url": "https://en.wikipedia.org/wiki/Hakea_persiehana"
+  },
+  {
+    "question": "From the text, what category does Sculpture belong to?",
+    "ground_truth": "Sculpture is primarily a topic.",
+    "answer": "Sculpture is primarily a topic.",
+    "url": "https://en.wikipedia.org/wiki/Sculpture",
+    "source_chunk_ids": [
+      "doc157_chunk25"
+    ],
+    "category": "inferential",
+    "question_id": "q50",
+    "source_url": "https://en.wikipedia.org/wiki/Sculpture"
+  },
+  {
+    "question": "Which topic has more content in the corpus: Garudan (2024 film) or Louis Roy Portelance?",
+    "ground_truth": "Garudan (2024 film)",
+    "answer": "Garudan (2024 film)",
+    "url": "https://en.wikipedia.org/wiki/Garudan_(2024_film)",
+    "source_chunk_ids": [
+      "doc259_chunk0",
+      "doc423_chunk0"
+    ],
+    "category": "comparative",
+    "question_id": "q51",
+    "source_url": "https://en.wikipedia.org/wiki/Garudan_(2024_film)"
+  },
+  {
+    "question": "Compare Cathy McMorris Rodgers and Debbie Haski-Leventhal: which has a longer Wikipedia entry?",
+    "ground_truth": "Cathy McMorris Rodgers",
+    "answer": "Cathy McMorris Rodgers",
+    "url": "https://en.wikipedia.org/wiki/Cathy_McMorris_Rodgers",
+    "source_chunk_ids": [
+      "doc309_chunk0",
+      "doc494_chunk0"
+    ],
+    "category": "comparative",
+    "question_id": "q52",
+    "source_url": "https://en.wikipedia.org/wiki/Cathy_McMorris_Rodgers"
+  },
+  {
+    "question": "Between Kawasaki-Daishi Station and New Zealand, which article provides more detail?",
+    "ground_truth": "New Zealand",
+    "answer": "New Zealand",
+    "url": "https://en.wikipedia.org/wiki/New_Zealand",
+    "source_chunk_ids": [
+      "doc304_chunk0",
+      "doc22_chunk0"
+    ],
+    "category": "comparative",
+    "question_id": "q53",
+    "source_url": "https://en.wikipedia.org/wiki/New_Zealand"
+  },
+  {
+    "question": "What is Johannesburg?",
+    "ground_truth": "the city 's many green trees , making Johannesburg one of the 'greenest ' cities in the world",
+    "answer": "the city 's many green trees , making Johannesburg one of the 'greenest ' cities in the world",
+    "url": "https://en.wikipedia.org/wiki/Johannesburg",
+    "source_chunk_ids": [
+      "doc135_chunk9"
+    ],
+    "category": "factual",
+    "question_id": "q54",
+    "source_url": "https://en.wikipedia.org/wiki/Johannesburg"
+  },
+  {
+    "question": "Which is described first in the alphabet: General Electric or Portugal?",
+    "ground_truth": "General Electric",
+    "answer": "General Electric",
+    "url": "https://en.wikipedia.org/wiki/General_Electric",
+    "source_chunk_ids": [
+      "doc108_chunk0",
+      "doc57_chunk0"
+    ],
+    "category": "comparative",
+    "question_id": "q55",
+    "source_url": "https://en.wikipedia.org/wiki/General_Electric"
+  },
+  {
+    "question": "Which topic has more content in the corpus: Taniya Bhatia or World War I?",
+    "ground_truth": "World War I",
+    "answer": "World War I",
+    "url": "https://en.wikipedia.org/wiki/World_War_I",
+    "source_chunk_ids": [
+      "doc284_chunk0",
+      "doc125_chunk0"
+    ],
+    "category": "comparative",
+    "question_id": "q56",
+    "source_url": "https://en.wikipedia.org/wiki/World_War_I"
+  },
+  {
+    "question": "Describe Kogălniceanu family briefly.",
+    "ground_truth": ", works for the stage etc",
+    "answer": ", works for the stage etc",
+    "url": "https://en.wikipedia.org/wiki/Kogălniceanu_family",
+    "source_chunk_ids": [
+      "doc203_chunk4"
+    ],
+    "category": "factual",
+    "question_id": "q57",
+    "source_url": "https://en.wikipedia.org/wiki/Kogălniceanu_family"
+  },
+  {
+    "question": "Give a comprehensive answer: What is Baymen and what makes it significant?",
+    "ground_truth": "The Baymen were the earliest European settlers with Afro-Jamaicans and Creole-Jamaicans , in the English logging concessions in the Bay of Honduras , Spanish territory that eventually became the colony of British Honduras ( modern-day Belize ). ''",
+    "answer": "The Baymen were the earliest European settlers with Afro-Jamaicans and Creole-Jamaicans , in the English logging concessions in the Bay of Honduras , Spanish territory that eventually became the colony of British Honduras ( modern-day Belize ). ''",
+    "url": "https://en.wikipedia.org/wiki/Baymen",
+    "source_chunk_ids": [
+      "doc366_chunk0",
+      "doc366_chunk1"
+    ],
+    "category": "multi-hop",
+    "question_id": "q58",
+    "source_url": "https://en.wikipedia.org/wiki/Baymen"
+  },
+  {
+    "question": "Define New Zealand.",
+    "ground_truth": "and Māori kinship roles resemble those of other Polynesian peoples",
+    "answer": "and Māori kinship roles resemble those of other Polynesian peoples",
+    "url": "https://en.wikipedia.org/wiki/New_Zealand",
+    "source_chunk_ids": [
+      "doc22_chunk28"
+    ],
+    "category": "factual",
+    "question_id": "q59",
+    "source_url": "https://en.wikipedia.org/wiki/New_Zealand"
+  },
+  {
+    "question": "What is Asking for a Ride?",
+    "ground_truth": "Slant , gave the album a positive review , giving it four stars out of five",
+    "answer": "Slant , gave the album a positive review , giving it four stars out of five",
+    "url": "https://en.wikipedia.org/wiki/Asking_for_a_Ride",
+    "source_chunk_ids": [
+      "doc247_chunk1"
+    ],
+    "category": "factual",
+    "question_id": "q60",
+    "source_url": "https://en.wikipedia.org/wiki/Asking_for_a_Ride"
+  },
+  {
+    "question": "What are two important facts about Leonard Johnson (defensive back, born 1990) from the article?",
+    "ground_truth": "Leonard Johnson ( born March 30 , 1990 ) is an American former professional football coach and former player who is a coaching assistant for the Buffalo Bills of the National Football League ( NFL ). one interception",
+    "answer": "Leonard Johnson ( born March 30 , 1990 ) is an American former professional football coach and former player who is a coaching assistant for the Buffalo Bills of the National Football League ( NFL ). one interception",
+    "url": "https://en.wikipedia.org/wiki/Leonard_Johnson_(defensive_back,_born_1990)",
+    "source_chunk_ids": [
+      "doc209_chunk0",
+      "doc209_chunk1"
+    ],
+    "category": "multi-hop",
+    "question_id": "q61",
+    "source_url": "https://en.wikipedia.org/wiki/Leonard_Johnson_(defensive_back,_born_1990)"
+  },
+  {
+    "question": "Explain Golus nationalism including both its definition and an interesting detail.",
+    "ground_truth": "Golus nationalism ( Yiddish : גלות נאַציאָנאַליזם Golus natsionalizm after golus , Hebrew : לאומיות גלות , romanized : Leumiyút gālūṯ ) , or diaspora nationalism , is a national movement of the Jewish people that argues for furthering Jewish national and cultural life in centers of large Jewish communities throughout the world while simultaneously seeking recognition for a Jewish national identity from world powers. he again attempted to have Yiddish recognized",
+    "answer": "Golus nationalism ( Yiddish : גלות נאַציאָנאַליזם Golus natsionalizm after golus , Hebrew : לאומיות גלות , romanized : Leumiyút gālūṯ ) , or diaspora nationalism , is a national movement of the Jewish people that argues for furthering Jewish national and cultural life in centers of large Jewish communities throughout the world while simultaneously seeking recognition for a Jewish national identity from world powers. he again attempted to have Yiddish recognized",
+    "url": "https://en.wikipedia.org/wiki/Golus_nationalism",
+    "source_chunk_ids": [
+      "doc222_chunk0",
+      "doc222_chunk1"
+    ],
+    "category": "multi-hop",
+    "question_id": "q62",
+    "source_url": "https://en.wikipedia.org/wiki/Golus_nationalism"
+  },
+  {
+    "question": "Define Australia.",
+    "ground_truth": "general children are required to attend school from the age of about 5 until about 16",
+    "answer": "general children are required to attend school from the age of about 5 until about 16",
+    "url": "https://en.wikipedia.org/wiki/Australia",
+    "source_chunk_ids": [
+      "doc198_chunk26"
+    ],
+    "category": "factual",
+    "question_id": "q63",
+    "source_url": "https://en.wikipedia.org/wiki/Australia"
+  },
+  {
+    "question": "What can you tell me about Lesotho?",
+    "ground_truth": "According to the International Telecommunication Union , 3",
+    "answer": "According to the International Telecommunication Union , 3",
+    "url": "https://en.wikipedia.org/wiki/Lesotho",
+    "source_chunk_ids": [
+      "doc176_chunk17"
+    ],
+    "category": "factual",
+    "question_id": "q64",
+    "source_url": "https://en.wikipedia.org/wiki/Lesotho"
+  },
+  {
+    "question": "Explain Eric Fleming (footballer) including both its definition and an interesting detail.",
+    "ground_truth": "Eric James Edward Fleming ( 16 March 1903 – 20 August 1984 ) was an Australian rules footballer who played for the Geelong Football Club in the Victorian Football League ( VFL ) , and for the Oakleigh Football Club in the Victorian Football Association ( VFA ). with several of the Fitzroy trainers , waving their towels , and a number of Fitzroy supporters who had come on to the field",
+    "answer": "Eric James Edward Fleming ( 16 March 1903 – 20 August 1984 ) was an Australian rules footballer who played for the Geelong Football Club in the Victorian Football League ( VFL ) , and for the Oakleigh Football Club in the Victorian Football Association ( VFA ). with several of the Fitzroy trainers , waving their towels , and a number of Fitzroy supporters who had come on to the field",
+    "url": "https://en.wikipedia.org/wiki/Eric_Fleming_(footballer)",
+    "source_chunk_ids": [
+      "doc204_chunk0",
+      "doc204_chunk1"
+    ],
+    "category": "multi-hop",
+    "question_id": "q65",
+    "source_url": "https://en.wikipedia.org/wiki/Eric_Fleming_(footballer)"
+  },
+  {
+    "question": "What is Albania?",
+    "ground_truth": "experienced a significant political transformation , traversing through distinct periods that included a monarchical rule , a communist regime and the eventual establishment of a democratic order",
+    "answer": "experienced a significant political transformation , traversing through distinct periods that included a monarchical rule , a communist regime and the eventual establishment of a democratic order",
+    "url": "https://en.wikipedia.org/wiki/Albania",
+    "source_chunk_ids": [
+      "doc173_chunk21"
+    ],
+    "category": "factual",
+    "question_id": "q66",
+    "source_url": "https://en.wikipedia.org/wiki/Albania"
+  },
+  {
+    "question": "Between Renal calyx and The Lake at the End of the World, which article provides more detail?",
+    "ground_truth": "Renal calyx",
+    "answer": "Renal calyx",
+    "url": "https://en.wikipedia.org/wiki/Renal_calyx",
+    "source_chunk_ids": [
+      "doc474_chunk0",
+      "doc308_chunk0"
+    ],
+    "category": "comparative",
+    "question_id": "q67",
+    "source_url": "https://en.wikipedia.org/wiki/Renal_calyx"
+  },
+  {
+    "question": "Give a comprehensive answer: What is United Kingdom and what makes it significant?",
+    "ground_truth": "The United Kingdom of Great Britain and Northern Ireland , commonly known as the United Kingdom ( UK ) or Britain , is a country in northwestern Europe , off the coast of the continental mainland. British Empire was the leading economic power for most of the 19th century , a position supported by its agricultural prosperity , its role as a dominant trading nation , a massive industrial capacity , significant technological achievements , and the rise of 19th-century London as the world 's principal financial centre",
+    "answer": "The United Kingdom of Great Britain and Northern Ireland , commonly known as the United Kingdom ( UK ) or Britain , is a country in northwestern Europe , off the coast of the continental mainland. British Empire was the leading economic power for most of the 19th century , a position supported by its agricultural prosperity , its role as a dominant trading nation , a massive industrial capacity , significant technological achievements , and the rise of 19th-century London as the world 's principal financial centre",
+    "url": "https://en.wikipedia.org/wiki/United_Kingdom",
+    "source_chunk_ids": [
+      "doc90_chunk0",
+      "doc90_chunk1"
+    ],
+    "category": "multi-hop",
+    "question_id": "q68",
+    "source_url": "https://en.wikipedia.org/wiki/United_Kingdom"
+  },
+  {
+    "question": "Describe Double Rush: what is it and provide one notable fact.",
+    "ground_truth": "Double Rush is an American sitcom that aired on CBS from January 4 to April 12 , 1995. and bookkeeper with the company until she can find a better job ; Barkley , the overqualified , cynical , spaced-out , wild-haired dispatcher , who wears extremely thick eyeglasses and dispenses philosophical advice as well as delivery assignments ; Hunter , a dim-witted daredevil who takes great pleasure in speeding through Midtown Manhattan traffic on his bicycle and is the fastest courier at Double Rush ; `` The Kid , '' a 75-year-old prone to joking about his sex life and lack of direction in life who has 58 years of experience as a messenger , never uses a bicycle , and always delivers messages on foot , making up for his painful lack of physical speed by knowing every shortcut in New York City ; and bicycle messengers Leo and Marlon",
+    "answer": "Double Rush is an American sitcom that aired on CBS from January 4 to April 12 , 1995. and bookkeeper with the company until she can find a better job ; Barkley , the overqualified , cynical , spaced-out , wild-haired dispatcher , who wears extremely thick eyeglasses and dispenses philosophical advice as well as delivery assignments ; Hunter , a dim-witted daredevil who takes great pleasure in speeding through Midtown Manhattan traffic on his bicycle and is the fastest courier at Double Rush ; `` The Kid , '' a 75-year-old prone to joking about his sex life and lack of direction in life who has 58 years of experience as a messenger , never uses a bicycle , and always delivers messages on foot , making up for his painful lack of physical speed by knowing every shortcut in New York City ; and bicycle messengers Leo and Marlon",
+    "url": "https://en.wikipedia.org/wiki/Double_Rush",
+    "source_chunk_ids": [
+      "doc476_chunk0",
+      "doc476_chunk1"
+    ],
+    "category": "multi-hop",
+    "question_id": "q69",
+    "source_url": "https://en.wikipedia.org/wiki/Double_Rush"
+  },
+  {
+    "question": "Describe Fear of falling: what is it and provide one notable fact.",
+    "ground_truth": "The fear of falling ( FOF ) , also referred to as basophobia ( or basiphobia ) , is a natural fear and is typical of most humans and mammals , in varying degrees of extremity. although unable to prove that this fear is innate , indicate that most human infants have well-developed depth perception and are able to make the connection between depth and the danger that accompanies falling",
+    "answer": "The fear of falling ( FOF ) , also referred to as basophobia ( or basiphobia ) , is a natural fear and is typical of most humans and mammals , in varying degrees of extremity. although unable to prove that this fear is innate , indicate that most human infants have well-developed depth perception and are able to make the connection between depth and the danger that accompanies falling",
+    "url": "https://en.wikipedia.org/wiki/Fear_of_falling",
+    "source_chunk_ids": [
+      "doc413_chunk0",
+      "doc413_chunk1"
+    ],
+    "category": "multi-hop",
+    "question_id": "q70",
+    "source_url": "https://en.wikipedia.org/wiki/Fear_of_falling"
+  },
+  {
+    "question": "According to the article, how would you classify Vietnam War?",
+    "ground_truth": "Vietnam War is primarily a topic.",
+    "answer": "Vietnam War is primarily a topic.",
+    "url": "https://en.wikipedia.org/wiki/Vietnam_War",
+    "source_chunk_ids": [
+      "doc4_chunk30"
+    ],
+    "category": "inferential",
+    "question_id": "q71",
+    "source_url": "https://en.wikipedia.org/wiki/Vietnam_War"
+  },
+  {
+    "question": "Between Exoplanet and John Rankine (writer), which article provides more detail?",
+    "ground_truth": "Exoplanet",
+    "answer": "Exoplanet",
+    "url": "https://en.wikipedia.org/wiki/Exoplanet",
+    "source_chunk_ids": [
+      "doc191_chunk0",
+      "doc271_chunk0"
+    ],
+    "category": "comparative",
+    "question_id": "q72",
+    "source_url": "https://en.wikipedia.org/wiki/Exoplanet"
+  },
+  {
+    "question": "Based on the description, what type of entity is Sunnyvale, California?",
+    "ground_truth": "Sunnyvale, California is primarily a topic.",
+    "answer": "Sunnyvale, California is primarily a topic.",
+    "url": "https://en.wikipedia.org/wiki/Sunnyvale,_California",
+    "source_chunk_ids": [
+      "doc450_chunk4"
+    ],
+    "category": "inferential",
+    "question_id": "q73",
+    "source_url": "https://en.wikipedia.org/wiki/Sunnyvale,_California"
+  },
+  {
+    "question": "Which is described first in the alphabet: Hawaii or Mount Patuha?",
+    "ground_truth": "Hawaii",
+    "answer": "Hawaii",
+    "url": "https://en.wikipedia.org/wiki/Hawaii",
+    "source_chunk_ids": [
+      "doc128_chunk0",
+      "doc419_chunk0"
+    ],
+    "category": "comparative",
+    "question_id": "q74",
+    "source_url": "https://en.wikipedia.org/wiki/Hawaii"
+  },
+  {
+    "question": "From the text, what category does Estonia belong to?",
+    "ground_truth": "Estonia is primarily a topic.",
+    "answer": "Estonia is primarily a topic.",
+    "url": "https://en.wikipedia.org/wiki/Estonia",
+    "source_chunk_ids": [
+      "doc10_chunk8"
+    ],
+    "category": "inferential",
+    "question_id": "q75",
+    "source_url": "https://en.wikipedia.org/wiki/Estonia"
+  },
+  {
+    "question": "Describe Andorra briefly.",
+    "ground_truth": "`` L'Edat Antiga i Mitjana a Andorra ''",
+    "answer": "`` L'Edat Antiga i Mitjana a Andorra ''",
+    "url": "https://en.wikipedia.org/wiki/Andorra",
+    "source_chunk_ids": [
+      "doc39_chunk30"
+    ],
+    "category": "factual",
+    "question_id": "q76",
+    "source_url": "https://en.wikipedia.org/wiki/Andorra"
+  },
+  {
+    "question": "Between HIV/AIDS and Colombia, which article provides more detail?",
+    "ground_truth": "Colombia",
+    "answer": "Colombia",
+    "url": "https://en.wikipedia.org/wiki/Colombia",
+    "source_chunk_ids": [
+      "doc29_chunk0",
+      "doc97_chunk0"
+    ],
+    "category": "comparative",
+    "question_id": "q77",
+    "source_url": "https://en.wikipedia.org/wiki/Colombia"
+  },
+  {
+    "question": "Which topic has more content in the corpus: Windows Metafile vulnerability or Probability theory?",
+    "ground_truth": "Probability theory",
+    "answer": "Probability theory",
+    "url": "https://en.wikipedia.org/wiki/Probability_theory",
+    "source_chunk_ids": [
+      "doc232_chunk0",
+      "doc69_chunk0"
+    ],
+    "category": "comparative",
+    "question_id": "q78",
+    "source_url": "https://en.wikipedia.org/wiki/Probability_theory"
+  },
+  {
+    "question": "What does the description suggest HTTP primarily is?",
+    "ground_truth": "HTTP is primarily a topic.",
+    "answer": "HTTP is primarily a topic.",
+    "url": "https://en.wikipedia.org/wiki/HTTP",
+    "source_chunk_ids": [
+      "doc122_chunk19"
+    ],
+    "category": "inferential",
+    "question_id": "q79",
+    "source_url": "https://en.wikipedia.org/wiki/HTTP"
+  },
+  {
+    "question": "What can you tell me about Germany?",
+    "ground_truth": "Europe—and its agricultural sector 1 % , as of 2023",
+    "answer": "Europe—and its agricultural sector 1 % , as of 2023",
+    "url": "https://en.wikipedia.org/wiki/Germany",
+    "source_chunk_ids": [
+      "doc197_chunk16"
+    ],
+    "category": "factual",
+    "question_id": "q80",
+    "source_url": "https://en.wikipedia.org/wiki/Germany"
+  },
+  {
+    "question": "Describe Myanmar: what is it and provide one notable fact.",
+    "ground_truth": "Myanmar , officially the Republic of the Union of Myanmar and also referred to as Burma ( the official English name until 1989 ) , is a country in northwest Southeast Asia. years later , but the country 's post-uprising military junta , led by members of the Tatmadaw , refused to cede power and continued to rule the country directly until 2011 , when the junta was officially dissolved following the 2010 general election",
+    "answer": "Myanmar , officially the Republic of the Union of Myanmar and also referred to as Burma ( the official English name until 1989 ) , is a country in northwest Southeast Asia. years later , but the country 's post-uprising military junta , led by members of the Tatmadaw , refused to cede power and continued to rule the country directly until 2011 , when the junta was officially dissolved following the 2010 general election",
+    "url": "https://en.wikipedia.org/wiki/Myanmar",
+    "source_chunk_ids": [
+      "doc7_chunk0",
+      "doc7_chunk1"
+    ],
+    "category": "multi-hop",
+    "question_id": "q81",
+    "source_url": "https://en.wikipedia.org/wiki/Myanmar"
+  },
+  {
+    "question": "Based on the description, what type of entity is Shinto?",
+    "ground_truth": "Shinto is primarily a topic.",
+    "answer": "Shinto is primarily a topic.",
+    "url": "https://en.wikipedia.org/wiki/Shinto",
+    "source_chunk_ids": [
+      "doc181_chunk26"
+    ],
+    "category": "inferential",
+    "question_id": "q82",
+    "source_url": "https://en.wikipedia.org/wiki/Shinto"
+  },
+  {
+    "question": "What is Rock music and what is one key characteristic mentioned about it?",
+    "ground_truth": "Rock music is a genre of popular music that originated in the United States as `` rock and roll '' in the late 1940s and early 1950s , developing into a range of styles from the mid-1960s , primarily in the United States and United Kingdom. and glam rock , which highlighted showmanship and visual style",
+    "answer": "Rock music is a genre of popular music that originated in the United States as `` rock and roll '' in the late 1940s and early 1950s , developing into a range of styles from the mid-1960s , primarily in the United States and United Kingdom. and glam rock , which highlighted showmanship and visual style",
+    "url": "https://en.wikipedia.org/wiki/Rock_music",
+    "source_chunk_ids": [
+      "doc37_chunk0",
+      "doc37_chunk1"
+    ],
+    "category": "multi-hop",
+    "question_id": "q83",
+    "source_url": "https://en.wikipedia.org/wiki/Rock_music"
+  },
+  {
+    "question": "What can be inferred about the nature of Melaleuca chisholmii from its description?",
+    "ground_truth": "Melaleuca chisholmii is primarily a topic.",
+    "answer": "Melaleuca chisholmii is primarily a topic.",
+    "url": "https://en.wikipedia.org/wiki/Melaleuca_chisholmii",
+    "source_chunk_ids": [
+      "doc311_chunk0"
+    ],
+    "category": "inferential",
+    "question_id": "q84",
+    "source_url": "https://en.wikipedia.org/wiki/Melaleuca_chisholmii"
+  },
+  {
+    "question": "What can you tell me about Mexico?",
+    "ground_truth": "to reconquer it during the 1820s , but eventually recognized its independence",
+    "answer": "to reconquer it during the 1820s , but eventually recognized its independence",
+    "url": "https://en.wikipedia.org/wiki/Mexico",
+    "source_chunk_ids": [
+      "doc200_chunk7"
+    ],
+    "category": "factual",
+    "question_id": "q85",
+    "source_url": "https://en.wikipedia.org/wiki/Mexico"
+  },
+  {
+    "question": "From the text, what category does Cuba belong to?",
+    "ground_truth": "Cuba is primarily a topic.",
+    "answer": "Cuba is primarily a topic.",
+    "url": "https://en.wikipedia.org/wiki/Cuba",
+    "source_chunk_ids": [
+      "doc64_chunk35"
+    ],
+    "category": "inferential",
+    "question_id": "q86",
+    "source_url": "https://en.wikipedia.org/wiki/Cuba"
+  },
+  {
+    "question": "Give a comprehensive answer: What is Memorial, Houston and what makes it significant?",
+    "ground_truth": "The Memorial area of Houston , Texas is located west of Downtown , northwest of Uptown , and south of Spring Branch. reconstruction of U",
+    "answer": "The Memorial area of Houston , Texas is located west of Downtown , northwest of Uptown , and south of Spring Branch. reconstruction of U",
+    "url": "https://en.wikipedia.org/wiki/Memorial,_Houston",
+    "source_chunk_ids": [
+      "doc303_chunk0",
+      "doc303_chunk1"
+    ],
+    "category": "multi-hop",
+    "question_id": "q87",
+    "source_url": "https://en.wikipedia.org/wiki/Memorial,_Houston"
+  },
+  {
+    "question": "What is Tuberculosis and what is one key characteristic mentioned about it?",
+    "ground_truth": "Tuberculosis ( TB ) , also known colloquially as the `` white death '' , or historically as consumption , is a contagious disease usually caused by Mycobacterium tuberculosis ( MTB ) bacteria. billion people , have latent TB",
+    "answer": "Tuberculosis ( TB ) , also known colloquially as the `` white death '' , or historically as consumption , is a contagious disease usually caused by Mycobacterium tuberculosis ( MTB ) bacteria. billion people , have latent TB",
+    "url": "https://en.wikipedia.org/wiki/Tuberculosis",
+    "source_chunk_ids": [
+      "doc96_chunk0",
+      "doc96_chunk1"
+    ],
+    "category": "multi-hop",
+    "question_id": "q88",
+    "source_url": "https://en.wikipedia.org/wiki/Tuberculosis"
+  },
+  {
+    "question": "Who or what is Muharem Kurbegovic?",
+    "ground_truth": "After the LAX bombing , the LAPD conducted a more thorough investigation , assembling a task force of 1,000 officers tasked with investigating and capturing the Alphabet Bomber , assisted by the Federal Bureau of Investigation and the Bureau of Alcohol , Tobacco , Firearms and Explosives",
+    "answer": "After the LAX bombing , the LAPD conducted a more thorough investigation , assembling a task force of 1,000 officers tasked with investigating and capturing the Alphabet Bomber , assisted by the Federal Bureau of Investigation and the Bureau of Alcohol , Tobacco , Firearms and Explosives",
+    "url": "https://en.wikipedia.org/wiki/Muharem_Kurbegovic",
+    "source_chunk_ids": [
+      "doc373_chunk4"
+    ],
+    "category": "factual",
+    "question_id": "q89",
+    "source_url": "https://en.wikipedia.org/wiki/Muharem_Kurbegovic"
+  },
+  {
+    "question": "What are two important facts about Hong Kong from the article?",
+    "ground_truth": "Hong Kong is a special administrative region of China. the top ten",
+    "answer": "Hong Kong is a special administrative region of China. the top ten",
+    "url": "https://en.wikipedia.org/wiki/Hong_Kong",
+    "source_chunk_ids": [
+      "doc151_chunk0",
+      "doc151_chunk1"
+    ],
+    "category": "multi-hop",
+    "question_id": "q90",
+    "source_url": "https://en.wikipedia.org/wiki/Hong_Kong"
+  },
+  {
+    "question": "What is Nairobi?",
+    "ground_truth": "into a modern metropolitan city with a diverse population and a growing economy",
+    "answer": "into a modern metropolitan city with a diverse population and a growing economy",
+    "url": "https://en.wikipedia.org/wiki/Nairobi",
+    "source_chunk_ids": [
+      "doc182_chunk1"
+    ],
+    "category": "factual",
+    "question_id": "q91",
+    "source_url": "https://en.wikipedia.org/wiki/Nairobi"
+  },
+  {
+    "question": "What can be inferred about the nature of Earth from its description?",
+    "ground_truth": "Earth is primarily a topic.",
+    "answer": "Earth is primarily a topic.",
+    "url": "https://en.wikipedia.org/wiki/Earth",
+    "source_chunk_ids": [
+      "doc174_chunk28"
+    ],
+    "category": "inferential",
+    "question_id": "q92",
+    "source_url": "https://en.wikipedia.org/wiki/Earth"
+  },
+  {
+    "question": "Which is described first in the alphabet: Nauru or Horace Joules?",
+    "ground_truth": "Horace Joules",
+    "answer": "Horace Joules",
+    "url": "https://en.wikipedia.org/wiki/Horace_Joules",
+    "source_chunk_ids": [
+      "doc77_chunk0",
+      "doc323_chunk0"
+    ],
+    "category": "comparative",
+    "question_id": "q93",
+    "source_url": "https://en.wikipedia.org/wiki/Horace_Joules"
+  },
+  {
+    "question": "Which topic has more content in the corpus: J Trust Bank or Afghanistan at the Cricket World Cup?",
+    "ground_truth": "Afghanistan at the Cricket World Cup",
+    "answer": "Afghanistan at the Cricket World Cup",
+    "url": "https://en.wikipedia.org/wiki/Afghanistan_at_the_Cricket_World_Cup",
+    "source_chunk_ids": [
+      "doc294_chunk0",
+      "doc372_chunk0"
+    ],
+    "category": "comparative",
+    "question_id": "q94",
+    "source_url": "https://en.wikipedia.org/wiki/Afghanistan_at_the_Cricket_World_Cup"
+  },
+  {
+    "question": "What does the description suggest Himalayas primarily is?",
+    "ground_truth": "Himalayas is primarily a topic.",
+    "answer": "Himalayas is primarily a topic.",
+    "url": "https://en.wikipedia.org/wiki/Himalayas",
+    "source_chunk_ids": [
+      "doc54_chunk18"
+    ],
+    "category": "inferential",
+    "question_id": "q95",
+    "source_url": "https://en.wikipedia.org/wiki/Himalayas"
+  },
+  {
+    "question": "What is Altin Lala and what is one key characteristic mentioned about it?",
+    "ground_truth": "Altin Dodë Lala ( Albanian pronunciation : [ aɫˈtin laɫa ] ; born 18 November 1975 ) is an Albanian former professional footballer who played as a defensive midfielder and later worked as a football manager. he confirmed he would continue his career with Bayern 's reserve team in the Regionalliga Bayern under coach Mehmet Scholl",
+    "answer": "Altin Dodë Lala ( Albanian pronunciation : [ aɫˈtin laɫa ] ; born 18 November 1975 ) is an Albanian former professional footballer who played as a defensive midfielder and later worked as a football manager. he confirmed he would continue his career with Bayern 's reserve team in the Regionalliga Bayern under coach Mehmet Scholl",
+    "url": "https://en.wikipedia.org/wiki/Altin_Lala",
+    "source_chunk_ids": [
+      "doc363_chunk0",
+      "doc363_chunk1"
+    ],
+    "category": "multi-hop",
+    "question_id": "q96",
+    "source_url": "https://en.wikipedia.org/wiki/Altin_Lala"
+  },
+  {
+    "question": "Explain what Electrical injury is.",
+    "ground_truth": "clinicians that specialize in diagnosis and treatment of various traumas that arise as a result of electrical injury",
+    "answer": "clinicians that specialize in diagnosis and treatment of various traumas that arise as a result of electrical injury",
+    "url": "https://en.wikipedia.org/wiki/Electrical_injury",
+    "source_chunk_ids": [
+      "doc421_chunk11"
+    ],
+    "category": "factual",
+    "question_id": "q97",
+    "source_url": "https://en.wikipedia.org/wiki/Electrical_injury"
+  },
+  {
+    "question": "Who or what is Malawi?",
+    "ground_truth": "The judicial system has been modified several times since the country 's independence in 1964",
+    "answer": "The judicial system has been modified several times since the country 's independence in 1964",
+    "url": "https://en.wikipedia.org/wiki/Malawi",
+    "source_chunk_ids": [
+      "doc72_chunk6"
+    ],
+    "category": "factual",
+    "question_id": "q98",
+    "source_url": "https://en.wikipedia.org/wiki/Malawi"
+  },
+  {
+    "question": "According to the article, how would you classify Himalayas?",
+    "ground_truth": "Himalayas is primarily a topic.",
+    "answer": "Himalayas is primarily a topic.",
+    "url": "https://en.wikipedia.org/wiki/Himalayas",
+    "source_chunk_ids": [
+      "doc54_chunk17"
+    ],
+    "category": "inferential",
+    "question_id": "q99",
+    "source_url": "https://en.wikipedia.org/wiki/Himalayas"
+  },
+  {
+    "question": "What can be inferred about the nature of Vanuatu from its description?",
+    "ground_truth": "Vanuatu is primarily a country.",
+    "answer": "Vanuatu is primarily a country.",
+    "url": "https://en.wikipedia.org/wiki/Vanuatu",
+    "source_chunk_ids": [
+      "doc70_chunk12"
+    ],
+    "category": "inferential",
+    "question_id": "q100",
+    "source_url": "https://en.wikipedia.org/wiki/Vanuatu"
+  }
+]
